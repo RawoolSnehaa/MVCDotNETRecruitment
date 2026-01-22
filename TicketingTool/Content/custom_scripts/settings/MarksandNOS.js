@@ -17,7 +17,7 @@ function loadData() {
                     "data": "id",
                     "orderable": false,
                     "render": function (data, type, row, meta) {
-                        return '<input type="hidden" value=' + dataa + '> <a href="#" class="btnEdit" style="margin-right: 5px;"><i class="fa fa-edit"></i></a> | &nbsp <a href="#" class="btnDelete" style="margin-right: 5px;"><i class="fa fa-trash"></i></a>';
+                        return '<input type="hidden" value=' + data + '> <a href="#" class="btnEdit" style="margin-right: 5px;"><i class="fa fa-edit"></i></a> | &nbsp <a href="#" class="btnDelete" style="margin-right: 5px;"><i class="fa fa-trash"></i></a>';
                     },
                 },
                 { 'data': 'marks_and_nos_name' },
