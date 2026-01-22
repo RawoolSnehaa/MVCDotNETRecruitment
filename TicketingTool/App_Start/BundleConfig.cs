@@ -25,7 +25,6 @@ namespace TicketingTool
             bundles.Add(new ScriptBundle("~/bundles/ThemeChanges").Include(
                      "~/Content/dist/js/adminlte.min.js"));
 
-
             bundles.Add(new ScriptBundle("~/bundles/NewRequests").Include(
                      "~/Content/custom_scripts/project_requirement/new_request/manage_requirement.js"));
 
@@ -55,6 +54,9 @@ namespace TicketingTool
 
             bundles.Add(new ScriptBundle("~/bundles/common").Include(
                     "~/Content/custom_scripts/common/common.js"));
+
+            bundles.Add(new ScriptBundle("~/bundles/chosen").Include(
+                    "~/Scripts/chosen.jquery.min.js"));
 
             bundles.Add(new ScriptBundle("~/bundles/datepicker").Include("~/Content/bower_components/bootstrap-datepicker/dist/js/bootstrap-datepicker.min.js"));
 

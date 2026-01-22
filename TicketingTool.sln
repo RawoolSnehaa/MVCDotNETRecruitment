@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.32929.386
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketingTool", "TicketingTool\TicketingTool.csproj", "{AED05116-E823-404F-B6D9-6ECFEF76BF0C}"
+	ProjectSection(ProjectDependencies) = postProject
+		{98DB6A09-F7C2-4C06-AFE9-E813A8AA1D9D} = {98DB6A09-F7C2-4C06-AFE9-E813A8AA1D9D}
+		{A4C051EB-ED3A-4CD3-8C5D-DB365818A189} = {A4C051EB-ED3A-4CD3-8C5D-DB365818A189}
+		{B0F89D5B-2590-4AD8-A9C5-82FCE63FFEB8} = {B0F89D5B-2590-4AD8-A9C5-82FCE63FFEB8}
+		{DA9139E6-80C8-438E-B5F7-F83194C10899} = {DA9139E6-80C8-438E-B5F7-F83194C10899}
+	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketingTool.Utilities", "TicketingTool.Utilities\TicketingTool.Utilities.csproj", "{B0F89D5B-2590-4AD8-A9C5-82FCE63FFEB8}"
 EndProject
