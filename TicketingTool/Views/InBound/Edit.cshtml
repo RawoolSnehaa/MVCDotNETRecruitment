@@ -16,7 +16,7 @@
             </div>
         </div>
         <div class="box-body">
-            <input type="hidden" id="id" value="ViewBag.Id" />
+            <input type="hidden" id="id" value="@ViewBag.Id" />
             <input type="text" style="display:none" id="id_ManiFest" value="" />
             <div class="box-body">
                 <div class="row">
@@ -150,10 +150,10 @@
                         </div>
                     </div>
                     @*<div class="col-md-3" style="margin-top:23px">
-                        <div style="float:right">
-                            <button type="button" id="btnProcess" class="btn btn-success btn-sm btnProcess"><i class="fa fa-save"></i> Process Now</button>
-                        </div>
-                    </div>*@
+                    <div style="float:right">
+                        <button type="button" id="btnProcess" class="btn btn-success btn-sm btnProcess"><i class="fa fa-save"></i> Process Now</button>
+                    </div>
+                </div>*@
                 </div>
             </div>
 
@@ -189,15 +189,15 @@
                 </div>
 
                 @*<div class="col-md-3">
-                    <label for="exampleInputEmail1">ETA. NOTICE </label>
-                    <input type="datetime-local" class="form-control" id="refno" name="refno" />
-                </div>*@
+                        <label for="exampleInputEmail1">ETA. NOTICE </label>
+                        <input type="datetime-local" class="form-control" id="refno" name="refno" />
+                    </div>*@
             </div>
             <div class="row">
                 <div class="col-md-3">
                     <div class="form-group">
                         <label for="exampleInputEmail1">Email</label>
-                        <input type="text" class="form-control" id="masteremail" name="masteremail" placeholder="Enter Email.">
+                        <input type="email" class="form-control" id="masteremail" name="masteremail" placeholder="Enter Email.">
                     </div>
                 </div>
                 <div class="col-md-3">
@@ -209,31 +209,31 @@
                     </div>
                 </div>
                 @*<div class="col-md-3">
-                    <label for="exampleInputEmail1">Commence to discharge cargo</label>
-                    <input type="date" class="form-control" id="refno" name="refno" />
-                </div>
-                <div class="col-md-3">
-                    <label for="exampleInputEmail1">Est. to complete loading cargo  </label>
-                    <input type="date" class="form-control" id="refno" name="refno" />
-                </div>
-                <div class="col-md-3">
-                    <label for="exampleInputEmail1">Plan for sailing   </label>
-                    <input type="date" class="form-control" id="refno" name="refno" />
-                </div>
-                <div class="col-md-3">
-                    <div class="form-group">
-                        <div class="form-group">
-                            <label for="exampleInputEmail1">How Many days vessel will stay at load port</label>
-                            <select name="StatusId" id="StatusId" class="form-control">
-                                <option value="0">--Select--</option>
-                                <option value="1">1 Day</option>
-                                <option value="2">2 Day</option>
-                                <option value="3">3 Day</option>
-                                <option value="4">4 to 60 Days.</option>
-                            </select>
-                        </div>
+                        <label for="exampleInputEmail1">Commence to discharge cargo</label>
+                        <input type="date" class="form-control" id="refno" name="refno" />
                     </div>
-                </div>*@
+                    <div class="col-md-3">
+                        <label for="exampleInputEmail1">Est. to complete loading cargo  </label>
+                        <input type="date" class="form-control" id="refno" name="refno" />
+                    </div>
+                    <div class="col-md-3">
+                        <label for="exampleInputEmail1">Plan for sailing   </label>
+                        <input type="date" class="form-control" id="refno" name="refno" />
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <div class="form-group">
+                                <label for="exampleInputEmail1">How Many days vessel will stay at load port</label>
+                                <select name="StatusId" id="StatusId" class="form-control">
+                                    <option value="0">--Select--</option>
+                                    <option value="1">1 Day</option>
+                                    <option value="2">2 Day</option>
+                                    <option value="3">3 Day</option>
+                                    <option value="4">4 to 60 Days.</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>*@
                 <div class="col-md-3">
                     <div class="form-group">
                         <label for="exampleInputEmail1">Owner’s Details</label>
@@ -285,7 +285,7 @@
                         <label for="exampleInputEmail1">
                             LAT
                         </label>
-                        <input type="text" class="form-control" id="lat" name="masteremail" placeholder="Enter lat.">
+                        <input type="text" class="form-control" id="lat" name="lat" placeholder="Enter lat.">
                     </div>
                 </div>
                 <div class="col-md-3">
@@ -293,7 +293,7 @@
                         <label for="exampleInputEmail1">
                             LONG
                         </label>
-                        <input type="text" class="form-control" id="longt" name="masteremail" placeholder="Enter long.">
+                        <input type="text" class="form-control" id="longt" name="longt" placeholder="Enter long.">
                     </div>
                 </div>
             </div>
@@ -761,13 +761,13 @@
                     <div class="row justify-content-center">
                         <!-- Center-align the content -->
                         <!--<div class="col-md-10 text-center" style="
-            margin-left: 63px;
-        ">-->
+                            margin-left: 63px;
+                        ">-->
                         <!-- Center-align the title -->
                         <!--<h2 style="margin-top: -3px">
-                Maritime Solutions (Thailand) Co., Ltd.
-            </h2>
-        </div>-->
+                                Maritime Solutions (Thailand) Co., Ltd.
+                            </h2>
+                        </div>-->
                         <div class="col-md-12 text-right">
                             <!-- Center-align the button -->
                             <button class="btn btn-primary" id="btnApproved">Approve Now</button>
@@ -849,11 +849,11 @@
                             <td style="border: 1px solid black; padding: 8px; text-align: left;">PINK GRANULAR MURIATE OF POTASH</tdstyle="border:>
                             <td style="border: 1px solid black; padding: 8px; text-align: left;">6,593.800 MT</td>
                         </tr>-->
-                        <!-- Add more rows for other cargo items -->
+                    <!-- Add more rows for other cargo items -->
                     <!--</table>-->
 
-                    <p style="margin:10px 20px 9px;">Total Gross Weight: <strong><span id="TotalQuantity" ></span> MT</strong></p>
-                   <strong> <p style="margin:0px 20px 9px;">E. & O.E.</p></strong>
+                    <p style="margin:10px 20px 9px;">Total Gross Weight: <strong><span id="TotalQuantity"></span> MT</strong></p>
+                    <strong> <p style="margin:0px 20px 9px;">E. & O.E.</p></strong>
                 </div>
             </div>
 

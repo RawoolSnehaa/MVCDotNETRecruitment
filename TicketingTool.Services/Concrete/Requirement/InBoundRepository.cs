@@ -1432,5 +1432,9 @@ namespace TicketingTool.Services.Concrete.Requirement
 
         }
 
+        public static async Task GetById(Guid id)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

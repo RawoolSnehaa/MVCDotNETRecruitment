@@ -1,25 +1,26 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
-using Newtonsoft.Json;
+using System.Configuration;
 using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Web;
 using System.Web.Mvc;
+using System.Web.Services.Description;
 using TicketingTool.Filters;
 using TicketingTool.Models.Common;
 using TicketingTool.Models.Constant;
 using TicketingTool.Models.Masters;
 using TicketingTool.Models.Models;
 using TicketingTool.Models.ViewModel;
+using TicketingTool.Services.Abstract.Mapping;
 using TicketingTool.Services.Abstract.Master;
 using TicketingTool.Services.Abstract.Requirement;
-using TicketingTool.Services.Abstract.Mapping;
-using System.Configuration;
-using TicketingTool.Utilities;
+using TicketingTool.Services.Abstract.Role;
 using TicketingTool.Services.Abstract.User;
 using TicketingTool.Services.Concrete.Mapping;
-using TicketingTool.Services.Abstract.Role;
+using TicketingTool.Utilities;
 
 namespace TicketingTool.Controllers
 {
@@ -87,6 +88,7 @@ namespace TicketingTool.Controllers
             var result = await _inboundRepository.GetManiFestByAutoId<master_inbound_manifest>((int)ManageInboundManiFest_Type.getById, auto_id);
             return Json(result, JsonRequestBehavior.AllowGet);
         }
+
         [HttpGet]
         public async Task<ActionResult> Edit(Guid id)
         {
@@ -94,6 +96,8 @@ namespace TicketingTool.Controllers
             var allMaster = await _masterRepository.GetAllMaster((int)MasterType.all);
             return View(allMaster);
         }
+
+
         public async Task<JsonResult> GetRequirementDetail(Guid id)
         {
             var result = await _inboundRepository.GetRow<master_inbound_requirement>((int)ManageInboundManiFest_Type.getById, id);

@@ -10,6 +10,12 @@ namespace TicketingTool.Models.ViewModel
 {
     public class vm_master
     {
+        public object id;
+        public object auto_id;
+        public object vessel_id;
+        public object discharge_port_id;
+        public object eta_date;
+
         public List<master_customer> customers { get; set; }
         public List<master_domain> domains { get; set; }
         public List<master_efficiency> efficiencies { get; set; }
@@ -50,7 +56,7 @@ namespace TicketingTool.Models.ViewModel
         public List<marks_and_nos> vm_marks_and_nos { get; set; }
         public List<Quantity_and_Kind_of_cargo> quantity_and_Kind_of_cargo { get; set; }
         public List<master_cargo_type> Master_cargo_type { get; set; }
-         public List<master_quantity_cargo> Master_quantity_cargo { get; set; }
+        public List<master_quantity_cargo> Master_quantity_cargo { get; set; }
         public List<master_FC_Stevedore_Operations> FC_Stevedore_Name { get; set; }
 
     }
